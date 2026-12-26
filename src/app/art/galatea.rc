@@ -1,0 +1,38 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "app_icon.h"
+
+IDI_GALATEA ICON "wallpaper.ico"
+
+#if defined(WLP_COMPONENT_HOST_ADMIN)
+#define GALATEA_DESCRIPTION "Galatea 壁纸宿主（管理员）\0"
+#elif defined(WLP_COMPONENT_HOST)
+#define GALATEA_DESCRIPTION "Galatea 壁纸宿主\0"
+#elif defined(WLP_COMPONENT_SELFTEST)
+#define GALATEA_DESCRIPTION "Galatea 自检\0"
+#else
+#define GALATEA_DESCRIPTION "Galatea\0"
+#endif
+
+1 VERSIONINFO
+ FILEVERSION WLP_MAJOR,WLP_MINOR,WLP_PATCH,0
+ PRODUCTVERSION WLP_MAJOR,WLP_MINOR,WLP_PATCH,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404B0"
+    BEGIN
+      VALUE "FileDescription", GALATEA_DESCRIPTION
+      VALUE "FileVersion", WLP_VERSION_STRING
+      VALUE "ProductName", "Galatea\0"
+      VALUE "ProductVersion", WLP_VERSION_STRING
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0804, 1200
+  END
+END

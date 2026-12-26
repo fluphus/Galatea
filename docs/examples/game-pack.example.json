@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "example-player",
+  "name": "示例游戏",
+  "executable": "ExamplePlayer.exe",
+  "windowClass": "UnityWndClass",
+  "engine": "Unity",
+  "publisher": "Example Studio",
+  "product": "Example Player",
+  "input": "unity",
+  "volume": 70,
+  "uninstallNames": [
+    "Example Player"
+  ],
+  "subfolders": [
+    "Example Player",
+    "Example Studio/Example Player"
+  ]
+}

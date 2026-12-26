@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "Arknights",
+  "name": "明日方舟",
+  "executable": "Arknights.exe",
+  "title": "Arknights",
+  "windowClass": "UnityWndClass",
+  "administrator": true,
+  "volume": 70,
+  "adapter": "Arknights",
+  "engine": "Unity",
+  "publisher": "HyperGryph",
+  "product": "Arknights",
+  "registryKey": "Software\\Hypergryph\\Launcher",
+  "registryValue": "install_path",
+  "registryChild": "*",
+  "uninstallNames": [
+    "鹰角启动器",
+    "Hypergryph Launcher",
+    "Arknights",
+    "明日方舟"
+  ],
+  "subfolders": [
+    "",
+    "Arknights Game",
+    "games\\Arknights Game",
+    "Hypergryph Launcher\\games\\Arknights Game",
+    "Arknights"
+  ]
+}

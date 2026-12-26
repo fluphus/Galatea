@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "BD2",
+  "name": "棕色尘埃2",
+  "executable": "BrownDust II.exe",
+  "title": "BrownDust II",
+  "windowClass": "UnityWndClass",
+  "administrator": false,
+  "volume": 80,
+  "adapter": "BD2",
+  "engine": "Unity",
+  "publisher": "Gamfs",
+  "product": "BrownDust II",
+  "registryKey": "Software\\Neowiz\\BrownDust2Starter",
+  "registryValue": "path",
+  "registryChild": "10000002",
+  "uninstallNames": [
+    "BrownDust2",
+    "BrownDust II",
+    "棕色尘埃2"
+  ],
+  "subfolders": [
+    "",
+    "BrownDust2_10000002",
+    "BrownDust2\\BrownDust2_10000002",
+    "Neowiz\\BrownDust2\\BrownDust2_10000002",
+    "BrownDust II",
+    "BrownDust2"
+  ]
+}

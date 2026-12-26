@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "games": [
+    "games/bd2.json",
+    "games/arknights.json"
+  ]
+}
